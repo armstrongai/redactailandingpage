@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --tli-green: #10452e;
+  --tli-green-dark: #0a2e1c;
+  --tli-gold: #cc9900;
+  --tli-gold-dark: #a67c00;
+  --foreground: #1a1a2e;
+  --background: #ffffff;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
