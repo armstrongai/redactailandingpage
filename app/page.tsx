@@ -18,7 +18,7 @@ export default function Home() {
       <section className="bg-white py-16 sm:py-20" aria-label="See how Redact AI works">
         <div className="max-w-6xl mx-auto px-6 sm:px-8 lg:px-10">
           <h2 className="text-2xl sm:text-3xl font-bold text-tli-green text-center mb-10">
-            See it in action
+            Watch PII disappear in seconds — so your documents are AI-ready before you ever leave your desk.
           </h2>
           <BeforeAfterSlider />
         </div>

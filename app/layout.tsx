@@ -8,9 +8,10 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Redact AI | FERPA-Compliant Redaction for Educators",
+  title:
+    "Redact AI — FERPA-Safe AI for Special Education Professionals | The Learning Index",
   description:
-    "The privacy gateway for special education. Safely use AI tools like Claude and ChatGPT without exposing student PII.",
+    "Redact AI strips student names, IDs, and sensitive details from evaluation drafts in seconds. Use AI tools like Claude and ChatGPT without FERPA risk. Try free for 7 days — no credit card required.",
 };
 
 export default function RootLayout({

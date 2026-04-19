@@ -7,21 +7,21 @@ import {
 const FEATURES = [
   {
     icon: FileSearch,
-    title: "PII Removal",
+    title: "Instant PII Removal",
     description:
-      "Automated scrubbing of Names, DOBs, Student IDs, and Addresses so you can share documents with confidence.",
+      "Names, DOBs, Student IDs, and addresses are flagged and replaced automatically. What used to take 20 minutes takes seconds.",
   },
   {
     icon: Shield,
-    title: "Security",
+    title: "Your Documents Never Leave Your Hands",
     description:
-      "Local Processing—no data stored on servers—and a Zero-Retention policy. Your documents never leave your control.",
+      "Local processing, zero data retention, no server storage. Walk into any district AI policy review with confidence.",
   },
   {
     icon: Sparkles,
-    title: "AI Integration",
+    title: "Use Claude and ChatGPT Without the Risk",
     description:
-      "Enables a safe workflow for summarizing FIEs and IEPs with AI. Redact first, then use Claude or ChatGPT without exposing PII.",
+      "Redact first, then hand your clean document to any AI tool. No guessing what's FERPA-safe — it already is.",
   },
 ];
 
@@ -29,6 +29,9 @@ export function Features() {
   return (
     <section id="features" className="bg-gray-50/50 py-20 sm:py-28">
       <div className="max-w-6xl mx-auto px-6 sm:px-8 lg:px-10">
+        <h2 className="text-2xl sm:text-3xl font-bold text-tli-green text-center mb-10">
+          Stop working around FERPA. Start working with it.
+        </h2>
         <div className="grid sm:grid-cols-3 gap-10 sm:gap-8">
           {FEATURES.map(({ icon: Icon, title, description }) => (
             <div

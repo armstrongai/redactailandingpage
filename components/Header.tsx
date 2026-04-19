@@ -43,7 +43,7 @@ export function Header() {
           rel="noopener noreferrer"
           className="shrink-0 rounded-lg bg-tli-gold px-4 py-2.5 text-sm font-semibold text-tli-green-dark shadow-sm hover:bg-tli-gold-dark focus:outline-none focus:ring-2 focus:ring-tli-gold focus:ring-offset-2 transition-colors"
         >
-          Get Started
+          Start 7-Day Free Trial
         </a>
       </div>
     </header>

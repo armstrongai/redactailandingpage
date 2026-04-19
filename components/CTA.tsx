@@ -8,14 +8,14 @@ export function CTA() {
           rel="noopener noreferrer"
           className="inline-flex items-center justify-center rounded-lg bg-tli-gold px-8 py-4 text-lg font-semibold text-tli-green-dark shadow-md hover:bg-tli-gold-dark focus:outline-none focus:ring-2 focus:ring-tli-gold focus:ring-offset-2 transition-colors"
         >
-          Start Redacting for $9.99
+          Start 7-Day Free Trial
         </a>
         <p className="text-gray-600">
           <a
-            href="mailto:contact@thelearningindex.com"
+            href="mailto:admin@thelearningindex.com"
             className="text-tli-green font-medium underline underline-offset-2 hover:text-tli-green-dark"
           >
-            Contact for District-Wide Licensing
+            Contact for District Licensing
           </a>
         </p>
       </div>

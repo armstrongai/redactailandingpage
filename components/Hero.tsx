@@ -8,23 +8,27 @@ export function Hero() {
           {/* Left: Copy + CTAs */}
           <div className="order-2 lg:order-1 text-center lg:text-left">
             <h1 className="text-4xl sm:text-5xl lg:text-[3.25rem] font-bold text-tli-green tracking-tight leading-[1.1]">
-              FERPA-Compliant Redaction in Seconds.
+              Your reports shouldn&apos;t be a FERPA liability.
             </h1>
             <p className="mt-6 text-lg sm:text-xl text-gray-600 leading-relaxed max-w-xl lg:max-w-none mx-auto lg:mx-0">
-              The privacy gateway for special education. Safely use AI tools like
-              Claude and ChatGPT without exposing student PII.
+              Redact AI strips student names, IDs, and sensitive details from evaluation drafts in seconds — so you can use AI confidently, legally, and without second-guessing every sentence.
             </p>
             <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+              <div className="flex flex-col items-center lg:items-start gap-2">
+                <a
+                  href="https://redactai.thelearningindex.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center rounded-lg bg-tli-gold px-6 py-3.5 text-base font-semibold text-tli-green-dark shadow-md hover:bg-tli-gold-dark focus:outline-none focus:ring-2 focus:ring-tli-gold focus:ring-offset-2 transition-colors"
+                >
+                  Start 7-Day Free Trial
+                </a>
+                <p className="text-sm text-gray-500 text-center lg:text-left max-w-xs">
+                  Then $9.99/month — cancel anytime. No credit card required to start.
+                </p>
+              </div>
               <a
-                href="https://redactai.thelearningindex.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center justify-center rounded-lg bg-tli-gold px-6 py-3.5 text-base font-semibold text-tli-green-dark shadow-md hover:bg-tli-gold-dark focus:outline-none focus:ring-2 focus:ring-tli-gold focus:ring-offset-2 transition-colors"
-              >
-                Start Redacting for $9.99
-              </a>
-              <a
-                href="mailto:contact@thelearningindex.com"
+                href="mailto:admin@thelearningindex.com"
                 className="inline-flex items-center justify-center rounded-lg border-2 border-gray-300 px-6 py-3.5 text-base font-semibold text-tli-green hover:border-tli-green hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-tli-green focus:ring-offset-2 transition-colors"
               >
                 Contact for District Licensing
